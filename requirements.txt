@@ -1,0 +1,8 @@
+scikit-learn
+tensorflow
+cuml
+pandas
+numpy
+matplotlib
+seaborn
+tqdm
